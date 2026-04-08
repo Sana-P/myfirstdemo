@@ -1,0 +1,2 @@
+hello from samp.txt file
+
